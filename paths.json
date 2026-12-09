@@ -1,7 +1,7 @@
 {
   "mappings": [
-    "/content/biweekly/:/",
-    "/content/biweekly/configuration:/.helix/config.json",
-    "/content/biweekly.resource/query-index.json:/query-index.json"
+    "/content/bpcl-ue/:/",
+    "/content/bpcl-ue/configuration:/.helix/config.json",
+    "/content/bpcl-ue.resource/query-index.json:/query-index.json"
   ]
 }
