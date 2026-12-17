@@ -1,3 +1,4 @@
+import { moveInstrumentation } from '../../scripts/scripts.js';
 import { fetchPlaceholders } from '../../scripts/placeholders.js';
 
 function updateActiveSlide(slide) {
@@ -20,18 +21,15 @@ function updateActiveSlide(slide) {
 
   const indicators = block.querySelectorAll('.carousel-slide-indicator');
   indicators.forEach((indicator, idx) => {
-    const button = indicator.querySelector('button');
     if (idx !== slideIndex) {
-      button.removeAttribute('disabled');
-      button.removeAttribute('aria-current');
+      indicator.querySelector('button').removeAttribute('disabled');
     } else {
-      button.setAttribute('disabled', true);
-      button.setAttribute('aria-current', true);
+      indicator.querySelector('button').setAttribute('disabled', 'true');
     }
   });
 }
 
-function showSlide(block, slideIndex = 0) {
+export function showSlide(block, slideIndex = 0, behavior = 'smooth') {
   const slides = block.querySelectorAll('.carousel-slide');
   let realSlideIndex = slideIndex < 0 ? slides.length - 1 : slideIndex;
   if (slideIndex >= slides.length) realSlideIndex = 0;
@@ -41,7 +39,7 @@ function showSlide(block, slideIndex = 0) {
   block.querySelector('.carousel-slides').scrollTo({
     top: 0,
     left: activeSlide.offsetLeft,
-    behavior: 'smooth',
+    behavior,
   });
 }
 
@@ -132,6 +130,7 @@ export default async function decorate(block) {
 
   rows.forEach((row, idx) => {
     const slide = createSlide(row, idx, carouselId);
+    moveInstrumentation(row, slide);
     slidesWrapper.append(slide);
 
     if (slideIndicators) {

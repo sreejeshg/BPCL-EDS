@@ -6,8 +6,50 @@
     ]
   },
   {
+    "id": "section",
+    "components": [
+      "accordion",
+      "button",
+      "cards",
+      "carousel",
+      "columns",
+      "embed",
+      "fragment",
+      "form",
+      "hero",
+      "image",
+      "quote",
+      "search",
+      "tabs",
+      "table",
+      "text",
+      "title",
+      "video"
+    ]
+  },
+  {
+    "id": "accordion",
+    "components": [
+      "accordion-item"
+    ]
+  },
+  {
+    "id": "cards",
+    "components": [
+      "card"
+    ]
+  },
+  {
+    "id": "carousel",
+    "components": [
+      "carousel-item"
+    ]
+  },
+  {
     "id": "columns",
-    "components": []
+    "components": [
+      "column"
+    ]
   },
   {
     "id": "column",
@@ -19,32 +61,37 @@
     ]
   },
   {
-    "id": "section",
+    "id": "table",
     "components": [
-      "text",
-      "image",
-      "button",
-      "title",
-      "hero",
-      "cards",
-      "columns",
-      "carousel",
-      "modal",
-      "table",
-      "tabs",
-      "accordion",
-      "embed",
-      "form",
-      "fragment",
-      "quote",
-      "search",
-      "video"
+      "table-row"
     ]
   },
   {
-    "id": "cards",
+    "id": "table-2-columns",
     "components": [
-      "card"
+      "table-col-2"
     ]
+  },
+  {
+    "id": "table-3-columns",
+    "components": [
+      "table-col-3"
+    ]
+  },
+  {
+    "id": "table-4-columns",
+    "components": [
+      "table-col-4"
+    ]
+  },
+  {
+    "id": "tabs",
+    "components": [
+      "tabs-item"
+    ]
+  },
+  {
+    "id": "video",
+    "components": []
   }
 ]

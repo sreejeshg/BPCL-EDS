@@ -212,12 +212,6 @@ function searchResultsContainer(block) {
   const results = document.createElement('ul');
   results.className = 'search-results';
   results.dataset.h = findNextHeading(block);
-
-  // add ARIA live region for screen reader announcements
-  results.setAttribute('role', 'status');
-  results.setAttribute('aria-live', 'polite');
-  results.setAttribute('aria-atomic', true);
-
   return results;
 }
 
@@ -258,7 +252,7 @@ function searchBox(block, config) {
 
 export default async function decorate(block) {
   const placeholders = await fetchPlaceholders();
-  const source = block.querySelector('a[href]') ? block.querySelector('a[href]').href : '/query-index.json';
+  const source = block.querySelector('a[href]')?.href || `${window.hlx.codeBasePath}/query-index.json`;
   block.innerHTML = '';
   block.append(
     searchBox(block, { source, placeholders }),
