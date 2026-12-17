@@ -32,7 +32,13 @@
       "modal",
       "table",
       "tabs",
-      "accordion"
+      "accordion",
+      "embed",
+      "form",
+      "fragment",
+      "quote",
+      "search",
+      "video"
     ]
   },
   {
