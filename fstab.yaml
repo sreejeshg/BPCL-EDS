@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: 'https://author-p232682-e2420071.adobeaemcloud.com/bin/franklin.delivery/sreejeshg/BPCL-EDS/main'
+    url: 'https://author-p232682-e2420071.adobeaemcloud.com/bin/franklin.delivery/sreejeshg/bpcl-eds/main'
     type: 'markup'
     suffix: '.html'
